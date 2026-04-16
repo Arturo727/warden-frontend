@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  warden-frontend-crud-tabs-functional:
+    build: .
+    container_name: warden-frontend-crud-tabs-functional
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev -- --host 0.0.0.0
